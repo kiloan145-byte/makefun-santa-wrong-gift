@@ -2,7 +2,8 @@
 
 Writes a single line (at most 200 characters) in Santa's voice excusing
 the wrong gift he delivered, to $MAKEFUN_OUTPUT_DIR/entry.txt,
-defaulting to /output/entry.txt. Standard library only.
+defaulting to /output/entry.txt. Standard library only, deterministic,
+no network or model calls.
 """
 
 import os
