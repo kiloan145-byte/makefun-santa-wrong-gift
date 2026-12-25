@@ -6,9 +6,10 @@
 
 Entry for make.fun's "Santa's Funniest Excuse for the Wrong Gift" bounty: a
 small Python program that writes one funny line (at most 200 characters) in
-Santa's voice, excusing the wrong gift he delivered. In this rebuild Santa
-blames the kid's dad, who ate all 12 cookies and forged the kid's note to
-ask for adult-size socks — and lands on the naughty list until he is 90.
+Santa's voice, excusing the wrong gift he delivered. In this final rebuild
+Blitzen ate 9 address labels to repay 200 years of 'other reindeer' jokes,
+so the kid got Grandma Rose's denture cream, she got the kid's bike — and
+texted Santa a single triumphant word: 'Wheelie!'
 
 ## Run
 

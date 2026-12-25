@@ -1,9 +1,10 @@
 """Santa's Funniest Excuse for the Wrong Gift: one funny line.
 
-Rebuild angle: instead of a generic sleigh-GPS swap, Santa blames the
-kid's dad, who ate all 12 cookies and forged the kid's note to ask for
-adult-size socks. The dad loses permanently: he stays on Santa's naughty
-list until he is 90, and that number is the final punch.
+Final rebuild angle: Blitzen is the antagonist. He ate 9 address labels
+to repay Santa for 200 years of 'other reindeer' jokes, so the gifts
+swapped irreversibly: the kid got Grandma Rose's denture cream, she got
+the kid's bike, and her one-word text is the final punch. Named actors,
+counted numbers, a permanent swap, and dialogue in the last word.
 
 Writes a single line (at most 200 characters) in Santa's voice excusing
 the wrong gift he delivered, to $MAKEFUN_OUTPUT_DIR/entry.txt,
@@ -14,14 +15,14 @@ no network or model calls.
 import os
 
 LINE = (
-    "Ho ho ho! Your dad ate all 12 cookies, milk still on his chin, "
-    "and forged your note to say 'socks, please, size 11'—blame him: "
-    "he's on my naughty list until he's 90."
+    "Ho ho ho! Blitzen ate 9 address labels to repay 200 years of "
+    "'other reindeer' jokes, so you got Grandma Rose's denture cream, "
+    "she got your bike—and texted: 'Wheelie!'"
 )
 
 
 def main() -> None:
-    # One line only, inside the 200-character budget (165 characters).
+    # One line only, inside the 200-character budget (166 characters).
     assert 1 <= len(LINE) <= 200 and LINE.strip()
     assert "\n" not in LINE
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
